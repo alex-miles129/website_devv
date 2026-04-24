@@ -1,0 +1,67 @@
+.how-section {
+  padding: 100px 0;
+  position: relative;
+  z-index: 2;
+  background: rgba(10, 10, 15, 0.4);
+  border-top: 1px solid var(--glass-border);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.how-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.how-card {
+  position: relative;
+  padding: 32px;
+  background: var(--bg-card);
+  border-radius: 16px;
+  border: 1px solid var(--glass-border);
+  transition: all 0.3s ease;
+}
+
+.how-card::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: -24px;
+  width: 24px;
+  height: 2px;
+  background: var(--glass-border);
+}
+
+.how-card:last-child::after {
+  display: none;
+}
+
+.how-number {
+  font-size: 3rem;
+  font-weight: 800;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.1);
+  color: transparent;
+  margin-bottom: 16px;
+}
+
+.how-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+@media (max-width: 1024px) {
+  .how-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+  }
+  .how-card::after {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .how-grid {
+    grid-template-columns: 1fr;
+  }
+}

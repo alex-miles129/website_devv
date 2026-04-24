@@ -1,0 +1,38 @@
+.trust-strip {
+  border-top: 1px solid var(--glass-border);
+  border-bottom: 1px solid var(--glass-border);
+  background: rgba(15, 15, 20, 0.3);
+  padding: 32px 0;
+  overflow: hidden;
+  position: relative;
+  z-index: 2;
+}
+
+.trust-marquee {
+  width: 100%;
+  overflow: hidden;
+}
+
+.trust-track {
+  display: flex;
+  gap: 64px;
+  width: max-content;
+  animation: scroll 30s linear infinite;
+}
+
+.trust-logo {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.4);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
